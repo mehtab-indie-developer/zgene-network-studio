@@ -309,6 +309,25 @@ a:focus-visible,button:focus-visible{outline:3px solid #58b5ea;outline-offset:3p
 .geneart-mark img{display:block;width:100%;height:100%;object-fit:cover}
 .geneart-project-label{font-size:10px;line-height:1.55}
 @media(max-width:650px){.geneart-mark{width:72px;height:72px;min-width:72px;border-radius:13px}}
+</style><style>
+/* Studio portfolio bridge: projects beyond GeneArt */
+.portfolio-bridge{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:center;margin-top:22px;padding:28px;border:1px solid #d8e9f6;border-radius:22px;background:linear-gradient(120deg,#f4faff,#fff);box-shadow:0 12px 34px rgba(22,74,121,.055)}
+.portfolio-bridge-copy h3{margin:8px 0 9px;color:#173f65;font-size:clamp(22px,2.7vw,31px);line-height:1.2;letter-spacing:-.035em}
+.portfolio-bridge-copy p{margin:0;color:#637c95;font-size:12px;line-height:1.8}
+.portfolio-bridge-button{display:inline-flex;align-items:center;gap:10px;margin-top:17px;padding:11px 16px;border-radius:999px;color:#fff;background:linear-gradient(110deg,#1268a9,#2994d5);font-size:11px;font-weight:850;box-shadow:0 8px 19px rgba(24,117,184,.17);transition:transform .2s,box-shadow .2s}
+.portfolio-bridge-button:hover{color:#fff;transform:translateY(-2px);box-shadow:0 12px 24px rgba(24,117,184,.23)}
+.portfolio-peeks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.portfolio-peek{min-height:128px;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:5px;padding:13px;border-radius:14px;color:#fff;position:relative;overflow:hidden;box-shadow:inset 0 1px 0 rgba(255,255,255,.18)}
+.portfolio-peek:after{content:"";position:absolute;top:-100%;left:-50%;height:300%;width:30%;transform:rotate(24deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.22),transparent);animation:panel-reflection 12s ease-in-out infinite}
+.peek-linktube{background:radial-gradient(circle at 82% 8%,#4fa7d1,transparent 48%),linear-gradient(145deg,#0a2845,#155c8c)}
+.peek-game{background:radial-gradient(circle at 70% 10%,#8fc2d7,transparent 35%),linear-gradient(145deg,#173c58,#0d263c)}
+.peek-animation{background:radial-gradient(circle at 75% 20%,#a9b7eb,transparent 38%),linear-gradient(145deg,#253b69,#163858)}
+.peek-symbol{font-size:25px;line-height:1;color:#e4f6ff}
+.portfolio-peek strong{font-size:11px;position:relative;z-index:1}
+.portfolio-peek small{font-size:8px;color:#d1e8f8;position:relative;z-index:1}
+@media(max-width:760px){.portfolio-bridge{grid-template-columns:1fr;padding:21px}.portfolio-peeks{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:440px){.portfolio-peeks{grid-template-columns:1fr}.portfolio-peek{min-height:88px}}
+@media(prefers-reduced-motion:reduce){.portfolio-bridge-button,.portfolio-peek:after{transition:none!important;animation:none!important}}
 </style></head>
 <body>
 <div class="topline"></div>
@@ -323,6 +342,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #58b5ea;outline-offset:3p
    <a href="#about" onclick="closeMenu()">About</a>
    <a href="#services" onclick="closeMenu()">What We Do</a>
    <a href="#work" onclick="closeMenu()">Our Work</a>
+   <a href="projects.html">Projects & Concepts</a>
    <a href="#platforms" onclick="closeMenu()">Platforms</a>
    <a href="#vision" onclick="closeMenu()">Our Vision</a>
    <a class="nav-cta" href="#contact" onclick="closeMenu()">Contact & Support <span aria-hidden="true">↗</span></a>
@@ -339,7 +359,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #58b5ea;outline-offset:3p
    <p class="hero-lead">We turn imagination into digital experiences—building applications, games, animation and creative technology with ambition, curiosity and a belief in what a small team can achieve together.</p>
    <div class="hero-actions">
     <a class="btn btn-primary" href="#services">Explore what we create <span aria-hidden="true">→</span></a>
-    <a class="btn btn-secondary" href="mailto:zgenenetwork@gmail.com">Contact our studio</a>
+    <a class="btn btn-secondary" href="projects.html">Explore our projects <span aria-hidden="true">↗</span></a>
    </div>
    <div class="hero-note">Independent in spirit. Collaborative by nature. Building for what's next.</div>
   </div>
@@ -469,6 +489,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #58b5ea;outline-offset:3p
     <div class="geneart-actions">
      <a class="btn btn-primary" href="https://geneart.assest-lab.workers.dev/" target="_blank" rel="noopener">Explore GeneArt <span>↗</span></a>
      <a class="btn btn-secondary" href="https://github.com/mehtab-indie-developer/GeneArt-Marketplace" target="_blank" rel="noopener">Project repository</a>
+     <a class="btn btn-secondary" href="projects.html">All studio projects ↗</a>
     </div>
    </div>
    <div class="geneart-showcase-side">
@@ -522,6 +543,19 @@ a:focus-visible,button:focus-visible{outline:3px solid #58b5ea;outline-offset:3p
    </article>
   </div>
   <div class="geneart-footnote"><strong>About beta features:</strong> GeneArt is web-first and installable as a PWA in supported browsers. Some catalogue entries are sample content, and some creator workspaces remain in beta or demo status. The current marketplace starter does not yet connect real paid checkout, shared cloud creator accounts, cloud uploads or server-side creator administration. Actual downloads, file formats, playback and export support depend on each listing, tool, browser and device.</div>
+  <div class="portfolio-bridge">
+   <div class="portfolio-bridge-copy">
+    <span class="kicker">Beyond GeneArt</span>
+    <h3>One product launched. More ideas taking shape.</h3>
+    <p>We're also developing LinkTube, exploring original mobile-game worlds, building 3D character and animation workflows, and researching future apps. Every project has its own stage—follow the project board to see what's live, in development and still a concept.</p>
+    <a class="portfolio-bridge-button" href="projects.html">Explore Projects & Future Concepts <span>↗</span></a>
+   </div>
+   <div class="portfolio-peeks" aria-label="Other Zgene project areas">
+    <div class="portfolio-peek peek-linktube"><span class="peek-symbol">▶</span><strong>LinkTube</strong><small>In development</small></div>
+    <div class="portfolio-peek peek-game"><span class="peek-symbol">◇</span><strong>Game Worlds</strong><small>Concept & prototyping</small></div>
+    <div class="portfolio-peek peek-animation"><span class="peek-symbol">✧</span><strong>3D & Animation</strong><small>In development</small></div>
+   </div>
+  </div>
  </div>
 </section>
 
@@ -590,7 +624,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #58b5ea;outline-offset:3p
     <div class="footer-brand"><img src="assets/zgene-logo-original.webp" alt="Zgene Network Studio logo"><span><strong>ZGENE NETWORK STUDIO</strong><small>Game & Animation Development Studio</small></span></div>
     <p class="footer-desc">A small team with big dreams—building applications, games, animation and creative digital experiences together.</p>
    </div>
-   <div><h4>Explore</h4><div class="footer-links"><a href="#about">About the studio</a><a href="#services">What we do</a><a href="#work">Our work</a><a href="#vision">Our vision</a><a href="#contact">Contact</a></div></div>
+   <div><h4>Explore</h4><div class="footer-links"><a href="#about">About the studio</a><a href="#services">What we do</a><a href="#work">Our work</a><a href="projects.html">Projects & future concepts</a><a href="#vision">Our vision</a><a href="#contact">Contact</a></div></div>
    <div><h4>Legal & Support</h4><div class="footer-links">
     <a href="https://mehtab-indie-developer.github.io/zgene-privacy-policy/">Privacy Policy ↗</a>
     <a href="https://mehtab-indie-developer.github.io/zgene-terms-of-service/">Terms of Service ↗</a>
