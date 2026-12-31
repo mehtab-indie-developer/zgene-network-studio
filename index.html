@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Zgene Network Studio is an independent creative technology studio building apps, games, animation and digital experiences. Small team. Big dreams.">
+<meta property="og:title" content="Zgene Network Studio — Small Team. Big Dreams.">
+<meta property="og:description" content="We turn ideas into applications, games, animation and digital experiences.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/zgene-logo-original.webp">
+<link rel="icon" type="image/webp" href="assets/zgene-logo-original.webp">
+<title>Zgene Network Studio | Small Team. Big Dreams.</title>
+<style>
+:root{
+ --ink:#102c4d;--ink2:#1b4168;--muted:#5f7690;--blue:#1679c4;--blue2:#3c9bdd;
+ --pale:#edf6ff;--pale2:#f6faff;--line:#dce9f5;--white:#fff;--navy:#071729;
+ --shadow:0 18px 55px rgba(22,72,119,.10);--max:1160px;
+ font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{margin:0;background:#fff;color:var(--ink);line-height:1.65}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--blue)}
+button{font:inherit}
+.wrap{width:min(var(--max),calc(100% - 44px));margin:0 auto}
+.topline{height:4px;background:linear-gradient(90deg,#0d5c9e,#278ed2,#8ec9ef)}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.93);backdrop-filter:blur(16px);border-bottom:1px solid rgba(215,230,244,.9)}
+.nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.brand{display:flex;align-items:center;gap:13px;min-width:0}
+.brand img{width:58px;height:58px;border-radius:12px;object-fit:contain;background:#050505;border:1px solid #dce8f2}
+.brand-copy{min-width:0}
+.brand-copy strong{display:block;font-size:15px;line-height:1.15;letter-spacing:.035em;color:#14385d;font-weight:850}
+.brand-copy span{display:block;margin-top:4px;font-size:9px;line-height:1.2;letter-spacing:.16em;text-transform:uppercase;color:#66809b;font-weight:750}
+.navlinks{display:flex;align-items:center;gap:25px;color:#47627f;font-size:13px;font-weight:650}
+.navlinks a{transition:color .2s}
+.navlinks a:hover{color:var(--blue)}
+.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;padding:12px 19px;font-size:13px;font-weight:750;transition:transform .2s,box-shadow .2s,background .2s}
+.nav-cta,.btn-primary{background:linear-gradient(110deg,#1269ad,#258fd2);color:#fff;box-shadow:0 8px 20px rgba(23,117,189,.19)}
+.nav-cta:hover,.btn-primary:hover{color:#fff;transform:translateY(-2px);box-shadow:0 12px 26px rgba(23,117,189,.25)}
+.btn-secondary{border:1px solid #cfe0ef;color:#1e5484;background:#fff}
+.btn-secondary:hover{background:#f2f8fd;transform:translateY(-2px)}
+.menu-toggle{display:none;width:42px;height:42px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);font-size:20px}
+.hero{position:relative;overflow:hidden;background:linear-gradient(125deg,#f5faff 0%,#fff 54%,#eef7ff 100%);border-bottom:1px solid #e5eff8}
+.hero:before{content:"";position:absolute;width:590px;height:590px;right:-190px;top:-280px;border:1px solid rgba(53,140,205,.13);border-radius:50%;box-shadow:0 0 0 48px rgba(53,140,205,.035),0 0 0 100px rgba(53,140,205,.025);pointer-events:none}
+.hero-inner{position:relative;display:grid;grid-template-columns:1.12fr .88fr;gap:60px;align-items:center;padding:82px 0 88px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:7px 12px;border:1px solid #d1e6f7;background:#fff;border-radius:999px;color:#2a76ad;font-size:10px;font-weight:850;letter-spacing:.16em;text-transform:uppercase}
+.eyebrow:before{content:"";width:7px;height:7px;background:#2995d5;border-radius:50%;box-shadow:0 0 0 4px rgba(41,149,213,.12)}
+h1{max-width:700px;margin:22px 0 17px;font-size:clamp(45px,6.2vw,76px);line-height:1.02;letter-spacing:-.055em;color:#12365e;font-weight:850}
+.grad{background:linear-gradient(95deg,#125a98,#1683c9 60%,#4a9ed2);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-lead{max-width:620px;margin:0;color:#536e89;font-size:clamp(16px,1.7vw,19px);line-height:1.75}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:29px}
+.hero-note{margin-top:23px;display:flex;align-items:center;gap:10px;color:#71869e;font-size:12px}
+.hero-note:before{content:"";width:27px;height:1px;background:#65a9d5}
+.logo-stage{position:relative;display:flex;align-items:center;justify-content:center;min-height:360px;padding:22px;border-radius:28px;background:radial-gradient(circle at 50% 25%,#183d67,#071524 72%);box-shadow:0 26px 65px rgba(7,30,54,.20);border:1px solid rgba(151,193,226,.42)}
+.logo-stage:before{content:"";position:absolute;inset:14px;border:1px solid rgba(190,222,245,.14);border-radius:19px}
+.logo-stage img{position:relative;width:min(100%,400px);height:auto;max-height:380px;object-fit:contain;filter:drop-shadow(0 12px 20px rgba(0,0,0,.18))}
+.logo-caption{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:#bdd8ee;font-size:9px;letter-spacing:.2em;text-transform:uppercase;font-weight:750}
+.section{padding:88px 0}
+.section-soft{background:var(--pale2);border-top:1px solid #e7f0f8;border-bottom:1px solid #e7f0f8}
+.section-head{max-width:720px;margin:0 auto 42px;text-align:center}
+.kicker{color:#2382be;font-size:10px;letter-spacing:.18em;text-transform:uppercase;font-weight:850}
+h2{margin:10px 0 13px;color:#173b62;font-size:clamp(29px,4vw,43px);line-height:1.13;letter-spacing:-.035em}
+.section-head p{margin:0;color:#687f98;font-size:15px;line-height:1.8}
+.about-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:54px;align-items:center}
+.about-card{padding:33px;border:1px solid #dce9f5;border-radius:23px;background:#fff;box-shadow:var(--shadow)}
+.about-card .big-quote{font-size:clamp(27px,3vw,39px);line-height:1.17;letter-spacing:-.04em;color:#174a78;font-weight:800}
+.about-card p{margin:18px 0 0;color:#657c94;font-size:14px}
+.about-copy p{color:#5b738e;font-size:15px;margin:0 0 17px}
+.about-copy strong{color:#1b4d7b}
+.principles{display:flex;flex-wrap:wrap;gap:10px;margin-top:23px}
+.principles span{padding:8px 12px;border-radius:999px;border:1px solid #d7e8f6;color:#34698f;background:#f4faff;font-size:11px;font-weight:750}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.cap-card{padding:25px 22px 24px;min-height:235px;border:1px solid #dce9f5;border-radius:19px;background:#fff;box-shadow:0 8px 27px rgba(24,75,120,.045);transition:transform .22s,box-shadow .22s,border-color .22s}
+.cap-card:hover{transform:translateY(-5px);box-shadow:0 17px 36px rgba(24,75,120,.10);border-color:#bddaf0}
+.iconbox{width:48px;height:48px;display:grid;place-items:center;border-radius:14px;background:#eaf5fe;color:#197cbd;margin-bottom:21px}
+.iconbox svg{width:23px;height:23px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.cap-card h3{margin:0 0 9px;color:#1a426b;font-size:16px}
+.cap-card p{margin:0;color:#6b8097;font-size:12px;line-height:1.7}
+.platforms{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.platform{padding:18px;border:1px solid #dce9f5;background:#fff;border-radius:15px;display:flex;align-items:center;gap:12px;color:#315c82;font-size:13px;font-weight:750}
+.platform .dot{width:9px;height:9px;border-radius:50%;background:#2c8dc9;box-shadow:0 0 0 5px #e9f5fd}
+.work-panel{display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center;padding:34px 38px;border-radius:23px;background:linear-gradient(115deg,#0d2e50,#155b91);color:#fff;box-shadow:0 20px 48px rgba(15,62,101,.18)}
+.work-panel h2{color:#fff;margin:7px 0 10px}
+.work-panel p{margin:0;color:#c7dced;font-size:14px;max-width:700px}
+.work-panel .kicker{color:#8ed4ff}
+.work-mark{width:76px;height:76px;border:1px solid rgba(255,255,255,.2);border-radius:22px;display:grid;place-items:center;color:#c6e9ff;background:rgba(255,255,255,.07)}
+.work-mark svg{width:35px;height:35px;stroke:currentColor;fill:none;stroke-width:1.4}
+.vision-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.vision-card{padding:29px;border:1px solid #dce9f5;border-radius:19px;background:#fff}
+.vision-card h3{margin:0 0 10px;color:#1b4a75;font-size:17px}
+.vision-card p{margin:0;color:#637a93;font-size:14px}
+.contact{background:#f1f8fe}
+.contact-box{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center;padding:40px;border-radius:24px;background:#fff;border:1px solid #d9e9f6;box-shadow:var(--shadow)}
+.contact-box h2{margin:8px 0 12px}
+.contact-box p{margin:0;color:#647c95;font-size:14px}
+.contact-details{display:flex;flex-direction:column;gap:10px;align-items:flex-end}
+.contact-details a{color:#1c75b3;font-weight:750;font-size:14px}
+footer{background:#071729;color:#b5cce0;padding:42px 0 24px}
+.footer-top{display:grid;grid-template-columns:1.3fr .7fr .8fr;gap:36px;padding-bottom:32px;border-bottom:1px solid rgba(190,220,244,.14)}
+.footer-brand{display:flex;align-items:center;gap:13px}
+.footer-brand img{width:57px;height:57px;border-radius:10px;background:#000;object-fit:contain}
+.footer-brand strong{display:block;color:#fff;font-size:14px;letter-spacing:.03em}
+.footer-brand small{display:block;margin-top:4px;color:#8eabc5;font-size:9px;letter-spacing:.12em;text-transform:uppercase}
+.footer-desc{max-width:360px;margin:15px 0 0;color:#95aec5;font-size:12px}
+footer h4{margin:2px 0 13px;color:#fff;font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+footer .footer-links{display:flex;flex-direction:column;gap:9px}
+footer .footer-links a{color:#a9c2d8;font-size:12px}
+footer .footer-links a:hover{color:#fff}
+.copyright{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding-top:20px;color:#7794ad;font-size:10px}
+.mobile-menu{display:none}
+@media(max-width:1000px){.hero-inner{gap:34px}.cards{grid-template-columns:repeat(2,1fr)}.platforms{grid-template-columns:repeat(2,1fr)}.navlinks{gap:16px}}
+@media(max-width:760px){
+ .wrap{width:min(var(--max),calc(100% - 32px))}
+ .nav{height:72px}.brand img{width:49px;height:49px}.brand-copy strong{font-size:13px}.brand-copy span{font-size:8px}
+ .menu-toggle{display:block}.navlinks{display:none;position:absolute;top:72px;left:0;right:0;padding:17px 22px 21px;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 16px 24px rgba(20,55,90,.08);flex-direction:column;align-items:stretch;gap:0}
+ .navlinks.open{display:flex}.navlinks a{padding:11px 0;border-bottom:1px solid #eef3f8}.nav-cta{margin-top:10px;text-align:center}
+ .hero-inner{grid-template-columns:1fr;padding:57px 0 62px;gap:36px}.hero-copy{max-width:650px}.logo-stage{min-height:280px;max-width:560px;margin:0 auto;width:100%}.logo-stage img{max-height:300px;width:min(100%,330px)}
+ .section{padding:67px 0}.about-grid{grid-template-columns:1fr;gap:23px}.about-card{padding:26px}.cards{grid-template-columns:repeat(2,1fr)}
+ .work-panel{grid-template-columns:1fr;padding:28px}.work-mark{display:none}.contact-box{grid-template-columns:1fr;padding:29px}.contact-details{align-items:flex-start}
+ .footer-top{grid-template-columns:1fr 1fr}.footer-main{grid-column:1/-1}
+}
+@media(max-width:480px){
+ h1{font-size:45px}.hero-actions .btn{width:100%}.logo-stage{min-height:240px;padding:16px}.logo-stage img{max-height:250px;width:min(100%,280px)}
+ .cards{grid-template-columns:1fr}.cap-card{min-height:0}.platforms{grid-template-columns:1fr}.vision-grid{grid-template-columns:1fr}
+ .footer-top{grid-template-columns:1fr}.footer-main{grid-column:auto}.copyright{flex-direction:column}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="topline"></div>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#home" aria-label="Zgene Network Studio home">
+   <img src="assets/zgene-logo-original.webp" alt="Zgene Network Studio original logo">
+   <span class="brand-copy"><strong>ZGENE NETWORK</strong><span>Game & Animation Development Studio</span></span>
+  </a>
+  <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" onclick="toggleMenu()">☰</button>
+  <nav class="navlinks" id="navlinks" aria-label="Main navigation">
+   <a href="#about" onclick="closeMenu()">About</a>
+   <a href="#services" onclick="closeMenu()">What We Do</a>
+   <a href="#work" onclick="closeMenu()">Our Work</a>
+   <a href="#vision" onclick="closeMenu()">Our Vision</a>
+   <a class="nav-cta" href="#contact" onclick="closeMenu()">Get in touch <span aria-hidden="true">↗</span></a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="wrap hero-inner">
+  <div>
+   <span class="eyebrow">Independent Creative Technology Studio</span>
+   <h1>Small Team.<br><span class="grad">Big Dreams.</span></h1>
+   <p class="hero-lead">We turn imagination into digital experiences—building applications, games, animation and creative technology with ambition, curiosity and a belief in what a small team can achieve together.</p>
+   <div class="hero-actions">
+    <a class="btn btn-primary" href="#services">Explore what we create <span aria-hidden="true">→</span></a>
+    <a class="btn btn-secondary" href="mailto:zgenenetwork@gmail.com">Contact our studio</a>
+   </div>
+   <div class="hero-note">Independent in spirit. Collaborative by nature. Building for what's next.</div>
+  </div>
+  <div class="logo-stage" aria-label="Zgene Network Studio logo">
+   <img src="assets/zgene-logo-original.webp" alt="Original Zgene Network Studio logo, unchanged">
+   <div class="logo-caption">Imagine · Create · Build Together</div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="about">
+ <div class="wrap about-grid">
+  <div class="about-card">
+   <div class="kicker">Who we are</div>
+   <div class="big-quote">A small team today. A bigger vision for tomorrow.</div>
+   <p>We believe meaningful work comes from shared purpose, steady learning and the courage to begin.</p>
+  </div>
+  <div class="about-copy">
+   <div class="kicker">About Zgene Network</div>
+   <h2>Built on creativity. Driven by possibility.</h2>
+   <p><strong>Zgene Network Studio</strong> is an independent game and animation development studio focused on creating useful, engaging and imaginative digital experiences.</p>
+   <p>Our work brings together ideas, design and technology. We are a small team, working side by side, learning through every project and turning ambitious concepts into real products.</p>
+   <p>We are building our studio step by step—with the hope of growing our capabilities, collaborating with talented people and bringing bigger ideas to life.</p>
+   <div class="principles"><span>Curiosity</span><span>Teamwork</span><span>Craft</span><span>Continuous learning</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="section section-soft" id="services">
+ <div class="wrap">
+  <div class="section-head">
+   <div class="kicker">What we do</div>
+   <h2>Ideas become experiences.</h2>
+   <p>From interactive entertainment to practical digital tools, we explore the possibilities of technology across creative formats and platforms.</p>
+  </div>
+  <div class="cards">
+   <article class="cap-card">
+    <div class="iconbox"><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2"/><path d="M10 18.5h4"/></svg></div>
+    <h3>Application Development</h3>
+    <p>Thoughtful digital tools and app experiences shaped around real ideas, usability and the people who use them.</p>
+   </article>
+   <article class="cap-card">
+    <div class="iconbox"><svg viewBox="0 0 24 24"><path d="M6 8h12a4 4 0 0 1 3.8 5.2l-1 3.2a2.6 2.6 0 0 1-4.3 1.1L14 16H10l-2.5 2.5a2.6 2.6 0 0 1-4.3-1.1l-1-3.2A4 4 0 0 1 6 8Z"/><path d="M7 11v4M5 13h4M16.5 12h.01M18.5 14h.01"/></svg></div>
+    <h3>Game Development</h3>
+    <p>Interactive worlds, gameplay systems and entertainment experiences designed to bring imagination to life.</p>
+   </article>
+   <article class="cap-card">
+    <div class="iconbox"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="m10 8 5 3-5 3V8ZM8 21h8M12 18v3"/></svg></div>
+    <h3>Animation & 3D</h3>
+    <p>Visual storytelling, animation and 3D-driven content that gives ideas movement, atmosphere and personality.</p>
+   </article>
+   <article class="cap-card">
+    <div class="iconbox"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H4zM2 19h20M8 9h8M8 12h5"/></svg></div>
+    <h3>Digital Experiences</h3>
+    <p>Creative digital products and connected experiences that bring design, media and technology together.</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="platforms">
+ <div class="wrap">
+  <div class="section-head">
+   <div class="kicker">Across platforms</div>
+   <h2>Made for the way people create and play.</h2>
+   <p>We aim to build experiences for the platforms that best serve each project and its audience.</p>
+  </div>
+  <div class="platforms">
+   <div class="platform"><span class="dot"></span>Mobile experiences</div>
+   <div class="platform"><span class="dot"></span>Desktop experiences</div>
+   <div class="platform"><span class="dot"></span>Web experiences</div>
+   <div class="platform"><span class="dot"></span>Interactive media</div>
+  </div>
+ </div>
+</section>
+
+<section class="section section-soft" id="work">
+ <div class="wrap">
+  <div class="work-panel">
+   <div>
+    <div class="kicker">Our work</div>
+    <h2>A growing collection of ideas.</h2>
+    <p>We're building our portfolio one project at a time. Product showcases, app logos and project stories will appear here as each release is ready to share.</p>
+   </div>
+   <div class="work-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M7 12h34v25H7zM13 6h22M17 19l6 5-6 5M27 29h8"/></svg></div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="vision">
+ <div class="wrap">
+  <div class="section-head">
+   <div class="kicker">Our vision</div>
+   <h2>Dream big. Build together. Keep moving forward.</h2>
+   <p>We want to grow through meaningful work, shared learning and the support of people who believe in creative ambition.</p>
+  </div>
+  <div class="vision-grid">
+   <article class="vision-card">
+    <h3>Our mission</h3>
+    <p>To transform ideas into well-crafted apps, games, animation and digital experiences—bringing care, creativity and determination to every project.</p>
+   </article>
+   <article class="vision-card">
+    <h3>Where we're heading</h3>
+    <p>To develop a studio capable of taking on bigger creative challenges, building lasting products and collaborating with partners who share our vision.</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="section contact" id="contact">
+ <div class="wrap">
+  <div class="contact-box">
+   <div>
+    <div class="kicker">Start a conversation</div>
+    <h2>Have an idea? Let's talk.</h2>
+    <p>For collaborations, project enquiries, partnerships or studio-related questions, reach out to Zgene Network Studio.</p>
+   </div>
+   <div class="contact-details">
+    <a href="mailto:zgenenetwork@gmail.com">zgenenetwork@gmail.com ↗</a>
+    <span style="color:#8398ad;font-size:11px">Zgene Network Studio</span>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="footer-top">
+   <div class="footer-main">
+    <div class="footer-brand"><img src="assets/zgene-logo-original.webp" alt="Zgene Network Studio logo"><span><strong>ZGENE NETWORK STUDIO</strong><small>Game & Animation Development Studio</small></span></div>
+    <p class="footer-desc">A small team with big dreams—building applications, games, animation and creative digital experiences together.</p>
+   </div>
+   <div><h4>Explore</h4><div class="footer-links"><a href="#about">About the studio</a><a href="#services">What we do</a><a href="#work">Our work</a><a href="#vision">Our vision</a><a href="#contact">Contact</a></div></div>
+   <div><h4>Legal & Support</h4><div class="footer-links">
+    <a href="https://mehtab-indie-developer.github.io/zgene-privacy-policy/">Privacy Policy ↗</a>
+    <a href="https://mehtab-indie-developer.github.io/zgene-terms-of-service/">Terms of Service ↗</a>
+    <a href="https://mehtab-indie-developer.github.io/zgene-refund-policy/">Refund Policy ↗</a>
+    <a href="https://mehtab-indie-developer.github.io/zgene-account-data-deletion/">Account & Data Deletion ↗</a>
+    <a href="mailto:zgenenetwork@gmail.com">Email the studio ↗</a>
+   </div></div>
+  </div>
+  <div class="copyright"><span>© 2026 Zgene Network Studio. All rights reserved.</span><span>Small Team. Big Dreams.</span></div>
+ </div>
+</footer>
+<script>
+function toggleMenu(){const n=document.getElementById('navlinks');const b=document.querySelector('.menu-toggle');const open=n.classList.toggle('open');b.setAttribute('aria-expanded',String(open));b.setAttribute('aria-label',open?'Close navigation':'Open navigation');b.textContent=open?'×':'☰'}
+function closeMenu(){const n=document.getElementById('navlinks');const b=document.querySelector('.menu-toggle');n.classList.remove('open');b.setAttribute('aria-expanded','false');b.setAttribute('aria-label','Open navigation');b.textContent='☰'}
+</script>
+</body>
+</html>
