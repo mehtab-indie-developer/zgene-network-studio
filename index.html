@@ -211,6 +211,97 @@ a:focus-visible,button:focus-visible{outline:3px solid #58b5ea;outline-offset:3p
  .cap-card:before{display:none}
  .brand img,.platform,.vision-card,.navlinks a,.hero-actions .btn{transition:none!important}
 }
+
+/* Platform, GeneArt portfolio and support sections */
+.platform-detail-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.platform-detail{position:relative;overflow:hidden;padding:23px;border:1px solid #dce9f5;border-radius:18px;background:linear-gradient(145deg,#fff,#f8fcff);box-shadow:0 8px 26px rgba(24,75,120,.045);transition:transform .22s,box-shadow .22s,border-color .22s}
+.platform-detail:after{content:"";position:absolute;top:-90%;left:-55%;width:28%;height:280%;transform:rotate(25deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.9),transparent);transition:left .65s ease;pointer-events:none}
+.platform-detail:hover{transform:translateY(-4px);border-color:#b9d9ef;box-shadow:0 15px 34px rgba(24,75,120,.09)}
+.platform-detail:hover:after{left:135%}
+.platform-detail-icon{display:grid;place-items:center;width:44px;height:44px;margin-bottom:17px;border-radius:13px;background:linear-gradient(145deg,#e7f4ff,#f7fbff);color:#197bbd;box-shadow:inset 0 1px 0 #fff,0 5px 13px rgba(26,107,165,.07)}
+.platform-detail-icon svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+.platform-detail h3{margin:0 0 7px;color:#1a426b;font-size:16px}
+.platform-detail p{margin:0;color:#6b8097;font-size:12px;line-height:1.72;min-height:62px}
+.platform-tags,.product-tags,.geneart-category-chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:15px}
+.platform-tags span,.product-tags span,.geneart-category-chips span{display:inline-flex;align-items:center;padding:5px 9px;border:1px solid #d9e9f6;border-radius:999px;background:#f4faff;color:#3d6d92;font-size:10px;font-weight:750}
+.platform-disclaimer{max-width:850px;margin:18px auto 0;text-align:center;color:#7a8da4;font-size:11px;line-height:1.7}
+.geneart-showcase{display:grid;grid-template-columns:1.25fr .75fr;overflow:hidden;border-radius:24px;background:#fff;border:1px solid #d7e8f5;box-shadow:0 20px 55px rgba(22,74,121,.09)}
+.geneart-showcase-main{position:relative;overflow:hidden;padding:36px;background:radial-gradient(ellipse at 90% 0%,rgba(102,186,231,.24),transparent 38%),linear-gradient(140deg,#0a2d4e,#145b91 74%,#0b365c);color:#fff}
+.geneart-showcase-main:after{content:"";position:absolute;top:-110%;left:-40%;width:24%;height:330%;transform:rotate(24deg);background:linear-gradient(90deg,transparent,rgba(225,245,255,.15),transparent);animation:panel-reflection 12s ease-in-out infinite;pointer-events:none}
+.geneart-showcase-main>*{position:relative;z-index:1}
+.geneart-showcase-top{display:flex;align-items:center;gap:11px;flex-wrap:wrap}
+.geneart-mark{display:grid;place-items:center;width:37px;height:37px;border-radius:11px;border:1px solid rgba(227,245,255,.26);background:rgba(255,255,255,.10);color:#fff;font-weight:900;font-size:17px;box-shadow:inset 0 1px 0 rgba(255,255,255,.2)}
+.geneart-project-label{color:#d5efff;font-size:9px;font-weight:850;letter-spacing:.17em}
+.geneart-live-label{display:inline-flex;align-items:center;gap:6px;margin-left:auto;padding:5px 9px;border:1px solid rgba(161,228,220,.35);border-radius:999px;color:#c7fbef;background:rgba(56,185,153,.13);font-size:9px;font-weight:850;letter-spacing:.08em}
+.geneart-live-label i{width:6px;height:6px;border-radius:50%;background:#64e0b8;box-shadow:0 0 10px #64e0b8}
+.geneart-showcase-main h3{margin:26px 0 12px;color:#fff;font-size:clamp(27px,3.3vw,39px);letter-spacing:-.04em}
+.geneart-showcase-main>p{max-width:720px;margin:0;color:#c4dcee;font-size:14px;line-height:1.8}
+.geneart-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px;padding-top:20px;border-top:1px solid rgba(222,243,255,.18)}
+.geneart-stats div{display:flex;flex-direction:column;gap:2px}
+.geneart-stats strong{color:#fff;font-size:28px;line-height:1;font-weight:850;letter-spacing:-.04em}
+.geneart-stats span{color:#bbd6eb;font-size:10px;line-height:1.4}
+.geneart-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:25px}
+.geneart-actions .btn-secondary{background:rgba(255,255,255,.08);border-color:rgba(223,242,255,.28);color:#effaff}
+.geneart-actions .btn-secondary:hover{background:rgba(255,255,255,.15)}
+.geneart-showcase-side{padding:34px 29px;background:linear-gradient(145deg,#f6fbff,#eaf5fe);display:flex;flex-direction:column;justify-content:center}
+.geneart-showcase-side h3{margin:10px 0 10px;color:#1b456e;font-size:23px;line-height:1.2;letter-spacing:-.035em}
+.geneart-showcase-side p{margin:0;color:#647e98;font-size:13px;line-height:1.75}
+.geneart-category-chips span{background:#fff}
+.product-suite-heading{display:flex;align-items:end;justify-content:space-between;gap:25px;margin:54px 0 22px}
+.product-suite-heading h3{margin:7px 0 0;color:#193f66;font-size:25px;letter-spacing:-.03em}
+.product-suite-heading>p{max-width:440px;margin:0;color:#73879d;font-size:12px;line-height:1.7}
+.product-suite-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.product-suite-card{position:relative;overflow:hidden;min-height:240px;padding:23px;border:1px solid #dce9f5;border-radius:18px;background:linear-gradient(145deg,#fff,#fbfdff);box-shadow:0 8px 25px rgba(24,75,120,.04);transition:transform .22s,box-shadow .22s,border-color .22s}
+.product-suite-card:after{content:"";position:absolute;top:-110%;left:-60%;width:27%;height:320%;transform:rotate(25deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.95),transparent);transition:left .7s ease;pointer-events:none}
+.product-suite-card:hover{transform:translateY(-4px);border-color:#bbd9ee;box-shadow:0 16px 36px rgba(24,75,120,.085)}
+.product-suite-card:hover:after{left:140%}
+.product-suite-meta{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.product-index{color:#9bb2c9;font-size:10px;font-weight:850;letter-spacing:.12em}
+.product-status{display:inline-flex;align-items:center;padding:5px 8px;border-radius:999px;font-size:8px;font-weight:850;letter-spacing:.09em}
+.product-status-core{background:#eaf5ff;color:#216da5;border:1px solid #d4e9f8}
+.product-status-beta{background:#fff7e9;color:#94631b;border:1px solid #f0dfbd}
+.product-suite-card h4{position:relative;z-index:1;margin:18px 0 8px;color:#1b456d;font-size:19px;letter-spacing:-.02em}
+.product-suite-card p{position:relative;z-index:1;margin:0;color:#687f97;font-size:12px;line-height:1.72}
+.product-tags{position:relative;z-index:1;margin-top:17px}
+.product-tags span{font-size:9px}
+.geneart-footnote{margin-top:18px;padding:16px 18px;border:1px solid #d7e8f6;border-radius:14px;background:#f4faff;color:#6b829a;font-size:11px;line-height:1.7}
+.geneart-footnote strong{color:#285a82}
+.support-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.support-card{padding:25px;border:1px solid #dce9f5;border-radius:18px;background:linear-gradient(145deg,#fff,#f9fcff);box-shadow:0 8px 25px rgba(24,75,120,.045);transition:transform .22s,box-shadow .22s,border-color .22s}
+.support-card:hover{transform:translateY(-4px);border-color:#bfdcf0;box-shadow:0 15px 34px rgba(24,75,120,.09)}
+.support-icon{display:grid;place-items:center;width:45px;height:45px;margin-bottom:18px;border-radius:13px;background:#e9f5ff;color:#197bbd}
+.support-icon svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+.support-card .kicker{font-size:9px}
+.support-card h3{margin:8px 0;color:#1a456f;font-size:17px}
+.support-card p{min-height:62px;margin:0;color:#6b8097;font-size:12px;line-height:1.7}
+.support-card>a{display:inline-flex;margin-top:16px;padding-bottom:3px;border-bottom:1px solid #bbd9ef;color:#176fae;font-size:12px;font-weight:800}
+.support-note{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:16px;padding:20px 23px;border:1px solid #d9e9f6;border-radius:16px;background:#fff}
+.support-note strong{color:#1c466e;font-size:13px}
+.support-note p{max-width:730px;margin:5px 0 0;color:#71869d;font-size:11px;line-height:1.7}
+.support-note-link{white-space:nowrap;color:#176fae;font-size:11px;font-weight:800}
+@media(max-width:950px){
+ .platform-detail-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .product-suite-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .geneart-showcase{grid-template-columns:1fr}
+ .geneart-showcase-side{padding:27px 32px}
+ .support-grid{grid-template-columns:1fr 1fr}
+ .support-card:last-child{grid-column:1/-1}
+}
+@media(max-width:650px){
+ .platform-detail-grid,.product-suite-grid,.support-grid{grid-template-columns:1fr}
+ .platform-detail p,.support-card p{min-height:0}
+ .product-suite-heading{align-items:flex-start;flex-direction:column;gap:8px;margin-top:42px}
+ .geneart-showcase-main{padding:26px 22px}
+ .geneart-showcase-side{padding:25px 22px}
+ .geneart-stats strong{font-size:24px}
+ .support-card:last-child{grid-column:auto}
+ .support-note{align-items:flex-start;flex-direction:column;gap:14px;padding:18px}
+ .geneart-actions .btn{width:100%}
+}
+@media(prefers-reduced-motion:reduce){
+ .platform-detail:after,.product-suite-card:after,.geneart-showcase-main:after{animation:none!important;transition:none!important}
+ .platform-detail,.product-suite-card,.support-card{transition:none!important}
+}
 </style>
 </head>
 <body>
@@ -226,8 +317,9 @@ a:focus-visible,button:focus-visible{outline:3px solid #58b5ea;outline-offset:3p
    <a href="#about" onclick="closeMenu()">About</a>
    <a href="#services" onclick="closeMenu()">What We Do</a>
    <a href="#work" onclick="closeMenu()">Our Work</a>
+   <a href="#platforms" onclick="closeMenu()">Platforms</a>
    <a href="#vision" onclick="closeMenu()">Our Vision</a>
-   <a class="nav-cta" href="#contact" onclick="closeMenu()">Get in touch <span aria-hidden="true">↗</span></a>
+   <a class="nav-cta" href="#contact" onclick="closeMenu()">Contact & Support <span aria-hidden="true">↗</span></a>
   </nav>
  </div>
 </header>
@@ -302,32 +394,128 @@ a:focus-visible,button:focus-visible{outline:3px solid #58b5ea;outline-offset:3p
  </div>
 </section>
 
-<section class="section" id="platforms">
+<section class="section section-soft" id="platforms">
  <div class="wrap">
   <div class="section-head">
-   <div class="kicker">Across platforms</div>
-   <h2>Made for the way people create and play.</h2>
-   <p>We aim to build experiences for the platforms that best serve each project and its audience.</p>
+   <div class="kicker">Built across platforms</div>
+   <h2>One studio. Many screens. Every kind of idea.</h2>
+   <p>We design and develop digital experiences for mobile, desktop and the web. Each project is planned around its audience, device capabilities and the best way to deliver it.</p>
   </div>
-  <div class="platforms">
-   <div class="platform"><span class="dot"></span>Mobile experiences</div>
-   <div class="platform"><span class="dot"></span>Desktop experiences</div>
-   <div class="platform"><span class="dot"></span>Web experiences</div>
-   <div class="platform"><span class="dot"></span>Interactive media</div>
+  <div class="platform-detail-grid">
+   <article class="platform-detail">
+    <span class="platform-detail-icon"><svg viewBox="0 0 24 24"><rect x="6.5" y="2" width="11" height="20" rx="2.2"/><path d="M10 18.5h4"/></svg></span>
+    <h3>Mobile</h3>
+    <p>Android and iOS applications, touch-first experiences, mobile games and companion tools.</p>
+    <div class="platform-tags"><span>Android</span><span>iOS</span></div>
+   </article>
+   <article class="platform-detail">
+    <span class="platform-detail-icon"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4M6 7h12"/></svg></span>
+    <h3>Desktop</h3>
+    <p>Productivity tools, creative software, launchers and interactive applications for desktop environments.</p>
+    <div class="platform-tags"><span>Windows</span><span>macOS</span><span>Linux</span></div>
+   </article>
+   <article class="platform-detail">
+    <span class="platform-detail-icon"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="15" rx="2"/><path d="M2 8h20M8 21h8M12 18v3"/></svg></span>
+    <h3>Web</h3>
+    <p>Responsive websites, browser-based applications, online platforms and interactive experiences.</p>
+    <div class="platform-tags"><span>Web</span><span>Browsers</span></div>
+   </article>
+   <article class="platform-detail">
+    <span class="platform-detail-icon"><svg viewBox="0 0 24 24"><path d="M5 3h14v18H5zM9 7h6M9 11h6M9 15h3"/></svg></span>
+    <h3>Installable web apps</h3>
+    <p>Progressive Web Apps with install and offline capabilities where supported and implemented.</p>
+    <div class="platform-tags"><span>PWA</span><span>Offline-ready*</span></div>
+   </article>
+   <article class="platform-detail">
+    <span class="platform-detail-icon"><svg viewBox="0 0 24 24"><rect x="3" y="2" width="18" height="20" rx="2.5"/><path d="M8 6h8M8 18h8"/></svg></span>
+    <h3>Tablets & touch devices</h3>
+    <p>Layouts and controls adapted for larger touch screens, compact screens and changing orientations.</p>
+    <div class="platform-tags"><span>Tablet</span><span>Touch</span></div>
+   </article>
+   <article class="platform-detail">
+    <span class="platform-detail-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg></span>
+    <h3>Cross-platform experiences</h3>
+    <p>Shared product experiences and connected workflows designed to work consistently across supported devices.</p>
+    <div class="platform-tags"><span>Multi-device</span><span>Connected</span></div>
+   </article>
   </div>
+  <p class="platform-disclaimer">*Platform availability depends on each product, release, browser and device. We do not claim that every product is available on every operating system; published compatibility is shown for each release.</p>
  </div>
 </section>
 
-<section class="section section-soft" id="work">
+<section class="section" id="work">
  <div class="wrap">
-  <div class="work-panel">
-   <div>
-    <div class="kicker">Our work</div>
-    <h2>A growing collection of ideas.</h2>
-    <p>We're building our portfolio one project at a time. Product showcases, app logos and project stories will appear here as each release is ready to share.</p>
-   </div>
-   <div class="work-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M7 12h34v25H7zM13 6h22M17 19l6 5-6 5M27 29h8"/></svg></div>
+  <div class="section-head">
+   <div class="kicker">Featured project · Zgene Network Studio</div>
+   <h2>GeneArt — a creative world in one place.</h2>
+   <p>GeneArt is our web-first digital asset marketplace and collection of creator workspaces, bringing creative resources and practical tools together for artists, developers and makers.</p>
   </div>
+  <div class="geneart-showcase">
+   <div class="geneart-showcase-main">
+    <div class="geneart-showcase-top"><span class="geneart-mark">G</span><span class="geneart-project-label">ZGENE ORIGINAL PROJECT</span><span class="geneart-live-label"><i></i> WEB PLATFORM</span></div>
+    <h3>Discover. Create. Build.</h3>
+    <p>Explore digital resources across 3D models, textures and materials, art, audio, animation, VFX, interfaces, tools and more. GeneArt also brings together focused creative studios for design, conversion, editing and 3D workflows.</p>
+    <div class="geneart-stats">
+     <div><strong>12</strong><span>marketplace categories</span></div>
+     <div><strong>10</strong><span>ConvertHub tool studios</span></div>
+     <div><strong>6</strong><span>creative workspaces</span></div>
+    </div>
+    <div class="geneart-actions">
+     <a class="btn btn-primary" href="https://geneart.assest-lab.workers.dev/" target="_blank" rel="noopener">Explore GeneArt <span>↗</span></a>
+     <a class="btn btn-secondary" href="https://github.com/mehtab-indie-developer/GeneArt-Marketplace" target="_blank" rel="noopener">Project repository</a>
+    </div>
+   </div>
+   <div class="geneart-showcase-side">
+    <span class="kicker">A creative toolkit</span>
+    <h3>Made for the process behind the final work.</h3>
+    <p>Browse assets, prepare creative files and explore dedicated tools—all through a responsive, installable web experience.</p>
+    <div class="geneart-category-chips"><span>3D & VRM</span><span>Textures</span><span>Art & UI</span><span>Music & Sound</span><span>VFX</span><span>Animation</span><span>Apps & Games</span><span>Creative tools</span></div>
+   </div>
+  </div>
+
+  <div class="product-suite-heading">
+   <div><div class="kicker">Inside GeneArt</div><h3>Specialist creator workspaces.</h3></div>
+   <p>Feature availability is shown honestly: beta tools and demos are labelled as such, and some workflows are still evolving.</p>
+  </div>
+  <div class="product-suite-grid">
+   <article class="product-suite-card">
+    <div class="product-suite-meta"><span class="product-index">01</span><span class="product-status product-status-core">CREATOR WORKSPACE</span></div>
+    <h4>Artora</h4>
+    <p>A creator design workspace for image composition, interface design and YouTube thumbnail layouts, with templates, editable canvas elements and signature tools.</p>
+    <div class="product-tags"><span>Image design</span><span>UI design</span><span>Thumbnail design</span></div>
+   </article>
+   <article class="product-suite-card">
+    <div class="product-suite-meta"><span class="product-index">02</span><span class="product-status product-status-beta">BETA</span></div>
+    <h4>ConvertHub</h4>
+    <p>Ten browser-based conversion studios for image, audio, video, PDF, documents, data, archives, 3D models, 2D-to-3D relief and vector workflows. Files are processed in the browser; some tools need online libraries.</p>
+    <div class="product-tags"><span>10 tool studios</span><span>Local processing</span></div>
+   </article>
+   <article class="product-suite-card">
+    <div class="product-suite-meta"><span class="product-index">03</span><span class="product-status product-status-beta">BETA DEMO</span></div>
+    <h4>VTube Kit</h4>
+    <p>A creator-workspace demonstration with an anime avatar maker, expressions and poses, scene layouts, live-input previews and recording controls.</p>
+    <div class="product-tags"><span>Avatar tools</span><span>Creator scenes</span></div>
+   </article>
+   <article class="product-suite-card">
+    <div class="product-suite-meta"><span class="product-index">04</span><span class="product-status product-status-beta">BETA</span></div>
+    <h4>VibeEdit</h4>
+    <p>A local-first browser video-editing workspace with multi-track timelines, titles, creator aspect ratios, keyframe animation and export options supported by the user's browser.</p>
+    <div class="product-tags"><span>Video editing</span><span>Keyframes</span><span>Browser-based</span></div>
+   </article>
+   <article class="product-suite-card">
+    <div class="product-suite-meta"><span class="product-index">05</span><span class="product-status product-status-beta">BETA · FREE ON WEB</span></div>
+    <h4>GTV — GeneArt Video Theatre</h4>
+    <p>A web beta for video discovery, Shorts, category filters, creator profiles and subscriptions. Creator information is currently stored in the browser, not in a shared multi-device account database.</p>
+    <div class="product-tags"><span>Video discovery</span><span>Creator profiles</span></div>
+   </article>
+   <article class="product-suite-card">
+    <div class="product-suite-meta"><span class="product-index">06</span><span class="product-status product-status-beta">EARLY ACCESS</span></div>
+    <h4>3D Clone Studio</h4>
+    <p>A browser-based 3D workspace for importing reference models, inspecting mesh topology, comparing geometry, experimenting with variations, editing material maps and exporting supported model formats.</p>
+    <div class="product-tags"><span>3D workflow</span><span>Mesh analysis</span><span>Model export</span></div>
+   </article>
+  </div>
+  <div class="geneart-footnote"><strong>About beta features:</strong> GeneArt is web-first and installable as a PWA in supported browsers. Some catalogue entries are sample content, and some creator workspaces remain in beta or demo status. Actual downloads, file formats, playback and export support depend on each listing, tool, browser and device.</div>
  </div>
 </section>
 
@@ -353,16 +541,37 @@ a:focus-visible,button:focus-visible{outline:3px solid #58b5ea;outline-offset:3p
 
 <section class="section contact" id="contact">
  <div class="wrap">
-  <div class="contact-box">
-   <div>
-    <div class="kicker">Start a conversation</div>
-    <h2>Have an idea? Let's talk.</h2>
-    <p>For collaborations, project enquiries, partnerships or studio-related questions, reach out to Zgene Network Studio.</p>
-   </div>
-   <div class="contact-details">
-    <a href="mailto:zgenenetwork@gmail.com">zgenenetwork@gmail.com ↗</a>
-    <span style="color:#8398ad;font-size:11px">Zgene Network Studio</span>
-   </div>
+  <div class="section-head">
+   <div class="kicker">Contact & support</div>
+   <h2>Talk to the people building it.</h2>
+   <p>Whether you are using one of our products, exploring a collaboration or simply want to know more about the studio, we welcome your message.</p>
+  </div>
+  <div class="support-grid">
+   <article class="support-card">
+    <span class="support-icon"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3z"/><path d="m3 6 9 7 9-7"/></svg></span>
+    <div class="kicker">General enquiries</div>
+    <h3>Contact the studio</h3>
+    <p>For studio information, project enquiries, feedback or general questions.</p>
+    <a href="mailto:zgenenetwork@gmail.com?subject=Zgene%20Network%20Studio%20Enquiry">zgenenetwork@gmail.com ↗</a>
+   </article>
+   <article class="support-card">
+    <span class="support-icon"><svg viewBox="0 0 24 24"><path d="M4 13v-2a8 8 0 0 1 16 0v2"/><path d="M4 13h3v6H5a2 2 0 0 1-2-2v-2a2 2 0 0 1 1-2ZM20 13h-3v6h2a2 2 0 0 0 2-2v-2a2 2 0 0 0-1-2ZM17 19c-.8 1.5-2 2-4 2h-1"/></svg></span>
+    <div class="kicker">Product help</div>
+    <h3>Technical support</h3>
+    <p>For app issues, broken features, installation questions or help with a Zgene product.</p>
+    <a href="mailto:zgenenetwork@gmail.com?subject=Zgene%20Product%20Support">Get product support ↗</a>
+   </article>
+   <article class="support-card">
+    <span class="support-icon"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l7-4 7 4v13M9 21v-6h6v6M8 10h.01M16 10h.01"/></svg></span>
+    <div class="kicker">Work together</div>
+    <h3>Partnerships & opportunities</h3>
+    <p>For funding conversations, business partnerships, publishing, collaboration and creative opportunities.</p>
+    <a href="mailto:zgenenetwork@gmail.com?subject=Zgene%20Partnership%20Enquiry">Discuss a partnership ↗</a>
+   </article>
+  </div>
+  <div class="support-note">
+   <div><strong>Help us help you.</strong><p>For technical support, include the product name, app version, your device and operating system, and a short description of what happened. Please never email passwords, sign-in codes or private keys.</p></div>
+   <a class="support-note-link" href="https://mehtab-indie-developer.github.io/zgene-privacy-policy/">Privacy & data requests ↗</a>
   </div>
  </div>
 </section>
