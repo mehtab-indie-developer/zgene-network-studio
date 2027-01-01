@@ -352,6 +352,26 @@ a:focus-visible,button:focus-visible{outline:3px solid #58b5ea;outline-offset:3p
 @media(max-width:900px){.release-card{grid-template-columns:1fr}.release-visual{padding:18px 18px 0}.release-copy{padding:28px}}
 @media(max-width:650px){.geneart-release{padding:30px 0}.release-visual{padding:12px 12px 0}.release-copy{padding:22px 20px 24px}.release-copy h2{font-size:34px}.release-actions{width:100%}.release-actions .btn{width:100%}}
 
+
+/* === LinkTube project spotlight === */
+.linktube-section{padding-top:0}
+.linktube-panel{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:245px minmax(0,1fr);gap:34px;align-items:center;padding:35px;border:1px solid #d6e8f7;border-radius:25px;background:radial-gradient(ellipse at 8% 0%,rgba(67,157,213,.15),transparent 42%),linear-gradient(125deg,#f4faff,#fff 58%,#eef7ff);box-shadow:0 18px 48px rgba(22,72,119,.09)}
+.linktube-panel:after{content:"";position:absolute;z-index:-1;top:-100%;left:-35%;width:24%;height:300%;transform:rotate(24deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.8),transparent);animation:panel-reflection 13s ease-in-out infinite;pointer-events:none}
+.linktube-logo-card{min-height:245px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:13px;padding:19px;border:1px solid rgba(145,196,230,.5);border-radius:22px;background:radial-gradient(circle at 50% 0%,#244c72,#09192b 75%);box-shadow:0 18px 38px rgba(7,31,54,.16),inset 0 1px 0 rgba(255,255,255,.16)}
+.linktube-logo-card img{display:block;width:min(100%,188px);height:auto;aspect-ratio:1;object-fit:contain;border-radius:24px;box-shadow:0 12px 24px rgba(0,0,0,.3)}
+.linktube-logo-card span{color:#c9e5f8;font-size:9px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;text-align:center}
+.linktube-heading-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.linktube-status{padding:6px 10px;border-radius:99px;background:#fff5e5;border:1px solid #f0dfbc;color:#96621a;font-size:9px;font-weight:900;letter-spacing:.12em;text-transform:uppercase}
+.linktube-copy h2{margin:12px 0;color:#173b62;font-size:clamp(27px,3.5vw,38px);line-height:1.13;letter-spacing:-.04em}
+.linktube-copy p{margin:0 0 12px;color:#607991;font-size:13px;line-height:1.8}
+.linktube-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:18px}
+.linktube-tags span{padding:6px 10px;border-radius:99px;border:1px solid #d7e7f4;background:#f6fbff;color:#426a8a;font-size:9px;font-weight:800}
+.linktube-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:22px}
+.linktube-policy-link{padding:10px 13px;color:#226b9f;font-size:11px;font-weight:800}
+.peek-linktube-logo{position:relative;z-index:1;width:48px;height:48px;object-fit:contain;border-radius:11px;box-shadow:0 7px 15px rgba(0,0,0,.2)}
+.portfolio-peek.peek-linktube{cursor:pointer}
+@media(max-width:760px){.linktube-panel{grid-template-columns:1fr;padding:24px}.linktube-logo-card{min-height:200px}.linktube-logo-card img{width:150px}}
+@media(prefers-reduced-motion:reduce){.linktube-panel:after{animation:none!important}}
 </style></head>
 <body>
 <div class="topline"></div>
@@ -367,6 +387,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #58b5ea;outline-offset:3p
    <a href="#services" onclick="closeMenu()">What We Do</a>
    <a href="#geneart-release" onclick="closeMenu()">Web Release</a>
    <a href="#work" onclick="closeMenu()">Our Work</a>
+   <a href="#linktube" onclick="closeMenu()">LinkTube</a>
    <a href="projects.html">Projects & Concepts</a>
    <a href="#platforms" onclick="closeMenu()">Platforms</a>
    <a href="#vision" onclick="closeMenu()">Our Vision</a>
@@ -601,9 +622,32 @@ a:focus-visible,button:focus-visible{outline:3px solid #58b5ea;outline-offset:3p
     <a class="portfolio-bridge-button" href="projects.html">Explore Projects & Future Concepts <span>↗</span></a>
    </div>
    <div class="portfolio-peeks" aria-label="Other Zgene project areas">
-    <div class="portfolio-peek peek-linktube"><span class="peek-symbol">▶</span><strong>LinkTube</strong><small>In development</small></div>
+    <a class="portfolio-peek peek-linktube" href="projects.html#linktube" aria-label="Explore the LinkTube project"><img class="peek-linktube-logo" src="assets/linktube-logo-official.webp" alt="Official LinkTube logo"><strong>LinkTube</strong><small>In development</small></a>
     <div class="portfolio-peek peek-game"><span class="peek-symbol">◇</span><strong>Game Worlds</strong><small>Concept & prototyping</small></div>
     <div class="portfolio-peek peek-animation"><span class="peek-symbol">✧</span><strong>3D & Animation</strong><small>In development</small></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="section linktube-section" id="linktube" aria-labelledby="linktube-title">
+ <div class="wrap">
+  <div class="linktube-panel">
+   <div class="linktube-logo-card">
+    <img src="assets/linktube-logo-official.webp" alt="Official LinkTube logo" width="320" height="320" loading="lazy" decoding="async">
+    <span> A Zgene Network Studio project </span>
+   </div>
+   <div class="linktube-copy">
+    <div class="linktube-heading-row"><span class="kicker">Creator platform · Studio project</span><span class="linktube-status">In development</span></div>
+    <h2 id="linktube-title">LinkTube — discover creators through the links they share.</h2>
+    <p>LinkTube is a creator-focused video discovery platform being developed by Zgene Network Studio. It is designed to help viewers discover Videos and Shorts hosted on supported external platforms, explore creator profiles and connected social links, and subscribe to the creators they follow.</p>
+    <p>Creators submit links to externally hosted videos for review; LinkTube is designed around discovery and linking rather than uploading and hosting the original video files. The app and its features are still being built and tested, so the final supported platforms and feature availability may change.</p>
+    <div class="linktube-tags" aria-label="LinkTube project areas"><span>Videos & Shorts</span><span>Creator profiles</span><span>Channel subscriptions</span><span>External platform links</span><span>Content discovery</span><span>Community safety</span></div>
+    <div class="linktube-actions">
+     <a class="btn btn-primary" href="projects.html#linktube">Explore LinkTube <span>↗</span></a>
+     <a class="btn btn-secondary" href="https://github.com/mehtab-indie-developer/linktube-v.1" target="_blank" rel="noopener">App repository <span>↗</span></a>
+     <a class="linktube-policy-link" href="https://mehtab-indie-developer.github.io/linktube-community-guidelines/" target="_blank" rel="noopener">Policy centre ↗</a>
+    </div>
    </div>
   </div>
  </div>
@@ -683,7 +727,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #58b5ea;outline-offset:3p
     <a href="mailto:zgenenetwork@gmail.com">Email the studio ↗</a>
    </div></div>
   </div>
-  <div class="copyright"><span>© 2026 Zgene Network Studio. All rights reserved.</span><span>Small Team. Big Dreams.</span></div>
+  <div class="copyright"><span>© 2027 Zgene Network Studio. All rights reserved.</span><span>Small Team. Big Dreams.</span></div>
  </div>
 </footer>
 <script>
